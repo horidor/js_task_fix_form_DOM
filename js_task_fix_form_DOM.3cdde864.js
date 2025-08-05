@@ -1,0 +1,2 @@
+"use strict";var $inputElements=document.querySelectorAll("input");$inputElements.forEach(function(e){var t=e.getAttribute("name"),l="".concat(t[0].toLocaleUpperCase()+t.slice(1));e.setAttribute("placeholder",l);var n=document.createElement("label");n.textContent=l,n.for=e.getAttribute("id"),n.className="field-label",e.parentElement.prepend(n)});
+//# sourceMappingURL=js_task_fix_form_DOM.3cdde864.js.map
